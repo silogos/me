@@ -1,0 +1,6 @@
+:HL["/me/_next/static/chunks/43xri2n881jei.css","style"]
+:HL["/me/_next/static/media/Jost_400_Book-s.p.1jgacat4aldnl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/me/_next/static/media/Jost_500_Medium-s.p.1-38egq6m4i8z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/me/_next/static/media/Jost_700_Bold-s.p.3j8bmo9a28mce.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"Q2MHplDBVmDLL7ar8oiAH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
