@@ -1,0 +1,62 @@
+[
+  {
+    "at": "hero",
+    "pose": "welcome",
+    "en": "Hey, I’m Amin. I’m a senior frontend engineer in Jakarta. I’ve spent 10 years building web and mobile products, for fintech, insurance, e-commerce, and enterprise software. Come on, let me show you what I’ve worked on.",
+    "id": "Halo, saya Amin. Saya senior frontend engineer di Jakarta. Sudah 10 tahun saya bikin produk web dan mobile, mulai dari fintech, asuransi, e-commerce, sampai software perusahaan. Yuk, saya ajak lihat apa saja yang pernah saya kerjakan."
+  },
+  {
+    "at": "payments",
+    "pose": "point",
+    "en": "This one’s from my time at Lemonilo. Credit card payments went through Xendit, and they were broken, so nobody could pay by card. I fixed it and got the payment method working again. After that, transactions went up.",
+    "id": "Ini waktu saya di Lemonilo. Pembayaran kartu kreditnya lewat Xendit, dan waktu itu rusak, jadi nggak bisa dipakai. Saya benerin sampai bisa jalan lagi. Setelah itu, transaksinya naik."
+  },
+  {
+    "at": "assistant",
+    "pose": "welcome",
+    "en": "At Aegislabs I led the frontend of two products. One is an AI platform, and the other is a system for managing maintenance in the distribution industry. I also showed the team how to use AI tools in their daily work, so they could build things and solve problems faster.",
+    "id": "Di Aegislabs, saya memimpin frontend untuk dua produk. Satu platform AI, satu lagi sistem untuk mengelola perawatan di industri distribusi. Saya juga ngajarin tim pakai AI di kerjaan sehari-hari, biar ngoding dan cari solusi jadi lebih cepat."
+  },
+  {
+    "at": "board",
+    "pose": "point",
+    "en": "Next is Astra Otoshop, an online store for genuine car parts. I joined through Doxadigital, and I built the article section from scratch. I also taught the team how to work with Scrum, and the project moved faster.",
+    "id": "Berikutnya Astra Otoshop, toko online untuk suku cadang asli. Saya masuk lewat Doxadigital, dan bikin bagian artikelnya dari nol. Saya juga ngajarin tim cara kerja pakai Scrum, dan proyeknya jadi lebih cepat."
+  },
+  {
+    "at": "caster",
+    "pose": "welcome",
+    "en": "Now for my own projects. This one is called Caster. It sends your Android phone’s screen, game audio, and microphone to a Mac, over Wi-Fi or a USB cable. You don’t have to turn on Developer Options. I made it for mobile gamers and streamers who use OBS.",
+    "id": "Nah, sekarang proyek pribadi saya. Yang ini namanya Caster. Layar HP Android, suara game, sama mikrofonnya bisa dikirim ke Mac, lewat Wi-Fi atau kabel USB. Nggak perlu nyalain opsi pengembang. Saya bikin ini buat gamer dan streamer yang pakai OBS."
+  },
+  {
+    "at": "vlow",
+    "pose": "point",
+    "en": "And this is VLOW, a video studio where an AI agent does the work. It writes the script, records the voice, and animates every scene in time with the words. There are 76 ready-made videos to start from. It’s open source, and you can see a few of the videos right here.",
+    "id": "Kalau ini VLOW, studio video yang dikerjakan sama agen AI. Dia yang nulis naskahnya, ngerekam suaranya, dan bikin animasinya pas sama kata-katanya. Ada 76 video siap pakai buat mulai. Proyeknya open source, dan beberapa videonya bisa dilihat di sini."
+  },
+  {
+    "at": "apps",
+    "pose": "welcome",
+    "en": "These are apps I built between 2016 and 2020. The first one, Gen iClick, is for Generali, an insurance company. I was their React Native consultant. Next to it is Rapel, a freelance project where I led the team and built the app too. Below are the apps from my time at Aegislabs, like Islamic Mind, Mindtrex, and My Samator.",
+    "id": "Ini aplikasi yang saya kerjakan dari 2016 sampai 2020. Yang pertama Gen iClick, punya Generali, perusahaan asuransi. Di sana saya konsultan React Native. Di sebelahnya ada Rapel, proyek freelance, saya memimpin tim sekaligus ikut bikin aplikasinya. Di bawahnya ada aplikasi waktu saya di Aegislabs, seperti Islamic Mind, Mindtrex, dan My Samator."
+  },
+  {
+    "at": "experience",
+    "pose": "point",
+    "en": "Here’s where I’ve worked since 2016. I started as a software engineer at Aegislabs. After that came Generali, Lemonilo, PLN Icon Plus, Astra Otoshop, and Jenius. Most recently, I’ve been the frontend technical lead at Aegislabs. Open any of them to see what I did there.",
+    "id": "Ini perjalanan kerja saya sejak 2016. Saya mulai sebagai software engineer di Aegislabs. Setelah itu ada Generali, Lemonilo, PLN Icon Plus, Astra Otoshop, dan Jenius. Terakhir, saya jadi technical lead frontend di Aegislabs. Buka salah satu kalau mau lihat apa saja yang saya kerjakan."
+  },
+  {
+    "at": "skills",
+    "pose": "welcome",
+    "en": "These are the tools I use. For the web, it’s React, Next.js, and Vue. For mobile, React Native. I also work on the backend, with Node.js and Laravel, and I test with tools like Playwright and Cypress. Down here is my education. I’m studying computer science online while working full-time.",
+    "id": "Ini teknologi yang saya pakai. Untuk web, ada React, Next.js, dan Vue. Untuk mobile, React Native. Saya juga pegang backend, pakai Node.js dan Laravel, dan untuk testing ada Playwright sama Cypress. Di bawahnya ada pendidikan saya. Sekarang saya kuliah informatika online, sambil kerja penuh waktu."
+  },
+  {
+    "at": "contact",
+    "pose": "thanks",
+    "en": "And that’s everything. If you’d like to work together, send me an email. The address is right here. You can also find me on LinkedIn and GitHub. Thanks for stopping by.",
+    "id": "Nah, itu semuanya. Kalau mau kerja bareng, kirim email aja. Alamatnya ada di sini. Bisa juga lewat LinkedIn atau GitHub. Makasih sudah mampir, ya."
+  }
+]
